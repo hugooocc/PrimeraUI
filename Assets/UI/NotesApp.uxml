@@ -1,0 +1,19 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/NotesApp.uss?fileID=7433441132597879392&amp;guid=5d3550ad15cff5c4abd0d8a0db9acca0&amp;type=3#NotesApp" />
+    <ui:VisualElement name="root" class="root" style="flex-grow: 1; flex-direction: column; width: auto; height: auto;">
+        <ui:Label text="NotesApp" name="NotesApp" style="-unity-font-style: bold; font-size: 20px;" />
+        <ui:VisualElement name="MainContainer" style="flex-grow: 1; flex-direction: row;">
+            <ui:VisualElement name="leftPanel" style="flex-grow: 1; width: 40%;">
+                <ui:TextField label="TextField" placeholder-text="filler text" name="nameField" />
+                <ui:TextField label="Text Field" placeholder-text="filler text" name="noteField" />
+                <ui:Button text="Afegir nota" name="addButton" />
+                <ui:Button text="Netejar" name="clearButton" />
+                <ui:ScrollView name="noteListContainer" />
+            </ui:VisualElement>
+            <ui:VisualElement name="rightPanel" style="flex-grow: 1; width: 182px; background-color: rgb(138, 135, 135);">
+                <ui:Label text="Selecciona una nota" name="detailTitleLabel" />
+                <ui:Label text="..." name="detailTextLabel" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
